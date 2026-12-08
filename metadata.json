@@ -1,0 +1,6 @@
+{
+  "name": "Visual Breakdown Studio",
+  "description": "An editorial visual research workspace that transforms video scripts and reference screenshots into annotated step-by-step breakdowns, reusable design rule libraries, and Claude-ready Skill packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
